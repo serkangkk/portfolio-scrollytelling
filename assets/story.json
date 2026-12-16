@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "Serkan Gökkaya — Full-Stack Developer",
+    "owner": "Serkan Gökkaya",
+    "tagline": "Merhaba, ben Serkan Gökkaya.",
+    "accent": "#C8F04E",
+    "background": "#0A0A0A"
+  },
+  "chapters": [
+    {
+      "id": "acilis",
+      "type": "video",
+      "title": "Açılış",
+      "scrollLength": 4,
+      "video": "video/benim_intro.mp4",
+      "poster": "video/benim_intro.jpg",
+      "overlays": [
+        {
+          "at": [0.0, 0.25],
+          "title": "Serkan Gökkaya",
+          "body": "Full-Stack Developer. İşletmeler için özel web yazılımları, e-ticaret entegrasyonları ve yapay zekâ çözümleri geliştiriyorum."
+        },
+        {
+          "at": [0.35, 0.6],
+          "body": "ASP.NET MVC, Laravel, Python ve bilgisayarlı görü projeleri üretiyorum."
+        },
+        {
+          "at": [0.7, 1.0],
+          "body": "Tasarımdan üretime: arayüz, dijital içerik ve akıllı sistemler bir arada."
+        }
+      ]
+    },
+    {
+      "id": "ben-kimim",
+      "type": "text",
+      "title": "Ben kimim?",
+      "scrollLength": 1.5,
+      "body": "Gaziantep'te yaşıyorum; **Full-Stack** yazılım geliştirici olarak web uygulamaları, CRM ve **e-ticaret** entegrasyonları geliştiriyorum. Bilgisayar Mühendisliği yüksek lisans eğitimime devam ederken Python, **YOLO** ve OpenCV ile **bilgisayarlı** **görü** projeleri de üretiyorum."
+    },
+    {
+      "id": "isler",
+      "type": "video",
+      "title": "Neler yaptım?",
+      "scrollLength": 4,
+      "video": "video/benim_work.mp4",
+      "poster": "video/benim_work.jpg",
+      "overlays": [
+        {
+          "at": [0.0, 0.3],
+          "title": "Projeler",
+          "body": "Aşağıda öne çıkan çalışmalarım var. Ayrıntılar için sağ alttaki sohbete sorabilirsin."
+        },
+        {
+          "at": [0.45, 0.8],
+          "body": "Her projede aynı çizgi: net mimari, güçlü entegrasyon, sade deneyim."
+        }
+      ]
+    },
+    {
+      "id": "projeler",
+      "type": "projects",
+      "title": "Projeler",
+      "scrollLength": 2.5,
+      "projects": [
+        {
+          "name": "GryTekno",
+          "description": "Teknoloji, oyun ve dijital dünya odaklı haber ve içerik platformu. İçerik yönetimi ve dijital yayıncılık odağıyla yayında.",
+          "highlights": [
+            "Teknoloji ve oyun odaklı güncel haber/blog akışı",
+            "Yönetilebilir içerik ve kategori mimarisi",
+            "Topluluk ve dijital yayıncılık deneyimi",
+            "Hızlı ve okunabilir web arayüzü"
+          ],
+          "tags": ["Web", "İçerik Platformu", "Yayıncılık"],
+          "url": "https://grytekno.com"
+        },
+        {
+          "name": "Mini The Machine",
+          "description": "Kamera görüntüsü üzerinde gerçek zamanlı nesne algılama ve takip yapan bilgisayarlı görü prototipi.",
+          "highlights": [
+            "Gerçek zamanlı nesne algılama ve kimlik takibi",
+            "PyTorch, YOLO ve CUDA ile yüksek hızda çıkarım",
+            "ByteTrack ile nesne takip sürekliliği",
+            "SQLite üzerinde görülme geçmişi kaydı"
+          ],
+          "tags": ["Python", "PyTorch", "OpenCV", "YOLO", "ByteTrack"],
+          "url": null
+        },
+        {
+          "name": "Web, E-Ticaret ve Kurumsal Yazılım",
+          "description": "İşletmeler ve ajanslar için özel web siteleri, yönetim panelleri, CRM ve ödeme/pazaryeri entegrasyonları.",
+          "highlights": [
+            "PayTR ve Yapı Kredi POSNET sanal POS entegrasyonları",
+            "Trendyol, NetGSM ve Uyumsoft e-Fatura bağlantıları",
+            "ASP.NET MVC, C#, Laravel ve SQL Server / MySQL altyapısı",
+            "Kurumsal kimlik ve kullanıcı deneyimi odaklı arayüzler"
+          ],
+          "tags": ["C#", "ASP.NET MVC", "Laravel", "PHP", "SQL"],
+          "url": "https://serkangokkaya.com"
+        }
+      ]
+    },
+    {
+      "id": "nasil-calisiyorum",
+      "type": "text",
+      "title": "Nasıl çalışıyorum?",
+      "scrollLength": 1.5,
+      "body": "Önce **analiz** ederim: ürünü kim kullanacak, iş süreci neye ihtiyaç duyuyor. Sonra uygun **mimariyi** ve kullanıcı deneyimini tasarlar, geliştirme ve **test** adımlarını tamamlarım."
+    },
+    {
+      "id": "iletisim",
+      "type": "contact",
+      "title": "İletişim",
+      "scrollLength": 1,
+      "body": "Birlikte bir şey yapalım.\nFull-stack geliştirme, özel yazılım, e-ticaret entegrasyonları ve yapay zekâ projeleri için yazabilirsin.",
+      "links": [
+        { "label": "E-posta", "url": "mailto:info@serkangokkaya.com" },
+        { "label": "Web Sitesi", "url": "https://serkangokkaya.com" },
+        { "label": "GryTekno", "url": "https://grytekno.com" }
+      ]
+    }
+  ]
+}
